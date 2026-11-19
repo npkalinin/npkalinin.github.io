@@ -84,7 +84,7 @@ selected_publications:
     arxiv: https://arxiv.org/abs/2405.13763
 ---
 
-I am a PhD student at the Institute of Science and Technology Austria (ISTA), advised by <a href="https://ist.ac.at/en/research/lampert-group/">Christoph Lampert</a>.
+I am a PhD student at the Institute of Science and Technology Austria (ISTA), advised by <a href="https://cvml.ista.ac.at/index.html">Christoph Lampert</a>.
 
 My research focuses on the theoretical foundations of differential privacy, particularly matrix factorization mechanisms for private machine learning and continual observation. I enjoy designing algorithms and studying their theoretical properties. More broadly, I am interested in connections between privacy, algorithms, statistics, learning theory, and optimization.
 
