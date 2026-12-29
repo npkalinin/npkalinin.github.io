@@ -34,6 +34,19 @@ social: false # includes social icons at the bottom of the page
 
 # Homepage selection. sort_date is the conference year/month.
 selected_publications:
+  # The two ICLR 2027 papers share a month; the day suffix keeps Beyond Square Roots on top.
+  - title: "Beyond Square Roots: Explicit Memory-Efficient Factorization for Multi-Epoch Private Learning"
+    authors: [Nikita P. Kalinin, Aki Rehn, Joel Daniel Andersson, Antti Honkela, Christoph H. Lampert]
+    venue: ICLR
+    year: 2027
+    sort_date: "2027-04-02"
+    arxiv: https://arxiv.org/abs/2605.18379
+  - title: Optimization Risk Bounds for Kolmogorov-Arnold Networks Trained by DP-SGD with Correlated Noise
+    authors: [Puyu Wang, Jan Schuchardt, Nikita P. Kalinin, Marcio Monteiro, Junyu Zhou, Sophie Fellenz, Christoph H. Lampert, Marius Kloft]
+    venue: ICLR
+    year: 2027
+    sort_date: "2027-04-01"
+    arxiv: https://arxiv.org/abs/2605.12648
   - title: Improved Error Bounds for Pure Differentially Private Continual Counting via Matrix Factorization
     authors: [Pavel Arkhipov, Nikita P. Kalinin]
     venue: SODA
